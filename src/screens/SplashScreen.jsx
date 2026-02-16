@@ -128,8 +128,8 @@ const styles = StyleSheet.create({
   },
 
   image: {
-    width: 120,
-    height: 120,
+    width: 150,
+    height: 150,
   },
 
   appName: {
