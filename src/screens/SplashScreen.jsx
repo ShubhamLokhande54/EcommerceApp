@@ -10,6 +10,7 @@ import {
   StatusBar,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import CustomButton from '../utils/CustomButton';
 
 const { width } = Dimensions.get('window');
 
@@ -70,12 +71,17 @@ function SplashScreen({ navigation }) {
         <View style={styles.buttonSection}>
           {showButton && (
             <Animated.View style={{ opacity: buttonOpacity }}>
-              <TouchableOpacity
+              <CustomButton
+                title="Submit"
+                onPress={() => navigation.replace('weburlpage')}
+              />
+
+              {/* <TouchableOpacity
                 style={styles.button}
-                onPress={() => navigation.replace('Home')}
+                onPress={() => navigation.replace('weburlpage')}
               >
                 <Text style={styles.buttonText}>Get Started</Text>
-              </TouchableOpacity>
+              </TouchableOpacity> */}
             </Animated.View>
           )}
         </View>
@@ -128,8 +134,8 @@ const styles = StyleSheet.create({
   },
 
   image: {
-    width: 150,
-    height: 150,
+    width: 160,
+    height: 160,
   },
 
   appName: {
